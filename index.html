@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Filibusterismo - Digital Pop-Up Book</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<audio id="flipSound" src="sounds/page-flip.mp3"></audio>
+
+<div class="texture-overlay"></div>
+
+<div class="book-container">
+
+    <!-- NAVIGATION BUTTONS -->
+    <button id="prevBtn" class="nav-btn">❮</button>
+    <button id="nextBtn" class="nav-btn">❯</button>
+
+    <!-- COVER PAGE -->
+    <div class="page page-cover active">
+        <div class="page-container">
+            <div class="content-box">
+                <h1 class="title-glow">El Filibusterismo</h1>
+                <p class="subtitle">The Reign of Greed</p>
+                <div class="divider"></div>
+                <p class="author"> José Rizal</p>
+                <p class="date"> Setyembre 18, 1891</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- STUDENT INFO PAGE -->
+    <div class="page page-student">
+        <div class="page-container">
+            <div class="content-box">
+                <h2 class="section-header">Impormasyon ng Mag-aaral</h2>
+                <div class="info-line">
+                    <span class="label">ANG LIBRO NITO AY ARI NI: </span>
+                    <span class="value"> Johan Dionicio</span>
+                </div>
+                <div class="info-line">
+                    <span class="label">Baitang Antas: </span>
+                    <span class="value"> Grade 10</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PANGUNAHING TAUHAN -->
+
+    <!-- SIMOUN PAGE -->
+<div class="page page-simoun">
+    <!-- VIDEO BACKGROUND -->
+    <video class="page-bg-video" autoplay muted loop>
+        <source src="videos/11186-228573647_medium.mp4" type="video/mp4">
+    </video>
+
+    <audio class="page-audio" loop preload="auto">
+    <source src="audio/never-again- class room scene108445.mp3" type="audio/mp3">
+</audio>
+
+<audio class="page-audio" loop preload="auto">
+    <source src="audio/simoun.fire.mp3" type="audio/mp3">
+</audio>
+
+    <div class="page-bg-overlay"></div>
+    <div class="page-container">
+        <div class="content-box">
+            <h2>Simoun</h2>
+            <div class="img-wrapper">
+                <img src="images/simoun.jpg" alt="Simoun" class="char-img">
+            </div>
+            <p>
+                Ang tunay na pagkakakilanlan ni Simoun ay si Crisostomo Ibarra. 
+                Isang mayamang manggagawa at rebolusyonaryo na naglalayong maghiganti sa mga korap na opisyal at prayle.
+                Sa kabila ng kanyang kayamanan at impluwensya, ang kanyang puso ay puno ng galit at lihim na plano na makakapinsala sa mga nang-aapi sa kanyang bayan.
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- BASILIO PAGE -->
+<div class="page page-basilio">
+    <video class="page-bg-video" autoplay muted loop>
+        <source src="videos/18826-296343703_small.mp4" type="video/mp4">
+    </video>
+    <audio class="page-audio" loop preload="auto">
+    <source src="audio/basilio437009.mp3" type="audio/mp3">
+</audio>
+
+<audio class="page-audio" loop preload="auto">
+    <source src="audio/basiliofire-sounds-356121.mp3" type="audio/mp3">
+</audio>
+    <div class="page-bg-overlay"></div>
+    <div class="page-container">
+        <div class="content-box">
+            <h2>Basilio</h2>
+            <div class="img-wrapper">
+                <img src="Images/basilio.jpg" alt="Basilio" class="char-img">
+            </div>
+            <p>
+                Isang estudyante sa San Juan de Dios Hospital at anak ni Sisa. 
+                Siya ay mahusay na manggagamot na may pagmamahal kay Juli at pag-asa sa pagbabago ng lipunan.
+                Sa kabila ng kanyang mahirap na pinagdaanan noong kabataan, nagsumikap si Basilio upang magkaroon ng mas magandang kinabukasan.
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- ISAGANI PAGE -->
+<div class="page page-isagani">
+    <video class="page-bg-video" autoplay muted loop>
+        <source src="videos/188710-883612324_medium.mp4" type="video/mp4">
+    </video>
+    <audio class="page-audio" loop preload="auto">
+    <source src="audio/isagani.mp3" type="audio/mp3">
+</audio>
+<audio class="page-audio" loop preload="auto">
+    <source src="audio/isaganiturning-paper-turning-page-290380.mp3" type="audio/mp3">
+</audio>
+    <div class="page-bg-overlay"></div>
+    <div class="page-container">
+        <div class="content-box">
+            <h2>Isagani</h2>
+            <div class="img-wrapper">
+                <img src="images/isagani.jpg" alt="Isagani" class="char-img">
+            </div>
+            <p>
+                Isang makata at estudyante na nagmamahal kay Paulita Gomez at nagsisilbing boses ng kabataang Pilipino sa paghahanap ng katarungan.
+                Kilala siya sa kanyang matinding paninindigan at handang ipaglaban ang kanyang mga prinsipyo kahit mahirap ang sitwasyon.
+            </p>
+        </div>
+    </div>
+</div>
+
+    <!-- PANTULONG NA TAUHAN -->
+
+    <!-- KABESANG TALES -->
+<div class="page page-kabesang">
+    <video class="page-bg-video" autoplay muted loop>
+        <source src="videos/kabesang.mp4" type="video/mp4">
+    </video>
+    <audio class="page-audio" loop preload="auto">
+    <source src="audio/kabesang.mp3" type="audio/mp3">
+</audio>
+<audio class="page-audio" loop preload="auto">
+    <source src="audio/kabesang-gun.mp3" type="audio/mp3">
+</audio>
+    <div class="page-bg-overlay"></div>
+    <div class="page-container">
+        <div class="content-box">
+            <h2>Kabesang Tales</h2>
+            <div class="img-wrapper">
+                <img src="Images/kabesang_tales.jpg" alt="Kabesang Tales" class="char-img">
+            </div>
+            <p>
+                Isang matandang magsasaka at ama ni Tadeo, kilala sa kanyang karunungan at simpleng pamumuhay.
+                Siya ay isang simbolo ng mga ordinaryong Pilipino na nagdurusa sa ilalim ng kolonyal na pamumuno ngunit may pag-asa pa rin sa pagbabago.
+            </p>
+        </div>
+    </div>
+</div>
+
+    <!-- TANDANG SELO PAGE --> 
+<div class="page page-tandang">
+    <video class="page-bg-video" autoplay muted loop>
+        <source src="videos/selo.mp4" type="video/mp4">
+    </video>
+    <audio class="page-audio" loop preload="auto">
+    <source src="audio/selo.mp3" type="audio/mp3">
+</audio>
+<audio class="page-audio" loop preload="auto">
+    <source src="audio/selo-wind-in-tall-grass-419782.mp3" type="audio/mp3">
+</audio>
+    <div class="page-bg-overlay"></div>
+    <div class="page-container">
+        <div class="content-box">
+            <h2>Tandang Selo</h2>
+            <div class="img-wrapper">
+                <img src="Images/tandang_selo.jpg" alt="Tandang Selo" class="char-img">
+            </div>
+                <p>Isang matandang lalaki na nagsilbing tagapag-alaga kay Basilio. Siya ay may malalim na karunungan at pagmamahal sa bayan.
+                    Sa dami ng trahedyang naranasan ng kanyang pamilya, siya ay naging tahimik at puno ng dalamhati.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- JULI PAGE -->
+<div class="page page-juli">
+    <video class="page-bg-video" autoplay muted loop>
+        <source src="videos/78-135733055_smalljuli.mp4" type="video/mp4">
+    </video>
+    <audio class="page-audio" loop preload="auto">
+    <source src="audio/juli.mp3" type="audio/mp3">
+</audio>
+<audio class="page-audio" loop preload="auto">
+    <source src="audio/juli-rain.mp3" type="audio/mp3">
+</audio>
+    <div class="page-bg-overlay"></div>
+    <div class="page-container">
+        <div class="content-box">
+            <h2>Juli</h2>
+            <div class="img-wrapper">
+                <img src="images/juli.jpg" alt="Juli" class="char-img">
+            </div>
+            <p>
+                Ang anak ni Sisa at pag-ibig ni Basilio. 
+                Isang simpleng dalaga na nagpapakita ng malalim na pagtitiwala at sakripisyo.
+                Handa siyang magsakripisyo para sa kapakanan ng kanyang pamilya at sa taong kanyang minamahal.
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- PAULITA GOMEZ PAGE -->
+<div class="page page-paulita">
+    <video class="page-bg-video" autoplay muted loop>
+        <source src="videos/paulita.mp4" type="video/mp4">
+    </video>
+    <audio class="page-audio" loop preload="auto">
+    <source src="audio/gomez.mp3" type="audio/mp3">
+</audio>
+<audio class="page-audio" loop preload="auto">
+    <source src="audio/gomez-chatter.mp3" type="audio/mp3">
+</audio>
+    <div class="page-bg-overlay"></div>
+    <div class="page-container">
+        <div class="content-box">
+            <h2>Paulita Gomez</h2>
+            <div class="img-wrapper">
+                <img src="images/paulita_gomez.jpg" alt="Paulita Gomez" class="char-img">
+            </div>
+            <p>
+                Ang anak ni Kapitan Tiago at dating pag-ibig ni Isagani. 
+                Isang magandang dalaga na may mapagkumbabang puso.
+                Sa kabila ng kanyang kagandahan at yaman, madalas siyang naapektuhan ng mga inaasahan ng lipunan sa kanya.
+            </p>
+        </div>
+    </div>
+</div>
+
+    <!-- JUANITO PELAEZ -->
+<div class="page page-pelaez">
+    <video class="page-bg-video" autoplay muted loop>
+        <source src="videos/juanito.mp4" type="video/mp4">
+    </video>
+    <audio class="page-audio" loop preload="auto">
+    <source src="audio/juanito.mp3" type="audio/mp3">
+</audio>
+<audio class="page-audio" loop preload="auto">
+    <source src="audio/juanito-walking.mp3" type="audio/mp3">
+</audio>
+    <div class="page-bg-overlay"></div>
+    <div class="page-container">
+        <div class="content-box">
+            <h2>Juanito Pelaez</h2>
+            <div class="img-wrapper">
+                <img src="Images/juanito_pelaez.jpg" alt="Juanito Pelaez" class="char-img">
+            </div>
+            <p>Isang estudyante na kilala sa kanyang pagiging mayabang ngunit may hangaring magtagumpay sa buhay.
+                Madalas siyang umaasa sa kanyang koneksyon at impluwensiya upang makalusot sa mga problema sa paaralan.
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- MAKARAIG -->
+<div class="page page-makaraig">
+    <video class="page-bg-video" autoplay muted loop>
+        <source src="videos/makaraig.mp4" type="video/mp4">
+    </video>
+    <audio class="page-audio" loop preload="auto">
+    <source src="audio/makaraig.mp3" type="audio/mp3">
+    
+</audio> <audio class="page-audio" loop preload="auto">
+    <source src="audio/isaganiturning-paper-turning-page-290380.mp3" type="audio/mp3">
+</audio>
+    <div class="page-bg-overlay"></div>
+    <div class="page-container">
+        <div class="content-box">
+            <h2>Makaraig</h2>
+            <div class="img-wrapper">
+                <img src="Images/makaraig.jpg" alt="Makaraig" class="char-img">
+            </div>
+            <p>Isang estudyante na kilala sa kanyang talino at pagiging disente sa pakikitungo sa iba.
+                Dahil sa kanyang kayamanan at impluwensiya, nagiging mahalagang bahagi siya sa mga plano ng mga estudyante.
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- PLACIDO PENITENTE -->
+<div class="page page-placido">
+    <video class="page-bg-video" autoplay muted loop>
+        <source src="videos/placido.mp4" type="video/mp4">
+    </video>
+    <audio class="page-audio" loop preload="auto">
+    <source src="audio/placido.mp3" type="audio/mp3">
+</audio>
+
+    <audio class="page-audio" loop preload="auto">
+        <source src="audio/placido-whisper.mp3" type="audio/mp3">
+    </audio>
+    <div class="page-bg-overlay"></div>
+    <div class="page-container">
+        <div class="content-box">
+            <h2>Placido Penitente</h2>
+            <div class="img-wrapper">
+                <img src="Images/placido.jpg" alt="Placido Penitente" class="char-img">
+            </div>
+            <p>Isang estudyante na madalas nagrereklamo sa sistema ng edukasyon ngunit walang konkretong hakbang para sa pagbabago.
+                Ipinapakita ng kanyang karakter ang pagkadismaya ng mga kabataang nahaharap sa hindi makatarungang sistema ng paaralan.
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- PADRE CAMORRA -->
+<div class="page page-camorra">
+    <video class="page-bg-video" autoplay muted loop>
+        <source src="videos/camorra.mp4" type="video/mp4">
+    </video>
+    <audio class="page-audio" loop preload="auto">
+    <source src="audio/camorra_charlie-kirk.mp3" type="audio/mp3">
+</audio>
+<audio class="page-audio" loop preload="auto">
+    <source src="audio/camorra-prayer-28312.mp3" type="audio/mp3">
+</audio>
+    <div class="page-bg-overlay"></div>
+    <div class="page-container">
+        <div class="content-box">
+            <h2>Padre Camorra</h2>
+            <div class="img-wrapper">
+                <img src="Images/padre_camorra.jpg" alt="Padre Camorra" class="char-img">
+            </div>
+            <p>Isang prayle na kilala sa pagiging mapagmataas at pabiro, madalas pinapahiya ang mga estudyante.
+                Ang kanyang asal ay nagpapakita ng pang-aabuso ng kapangyarihan ng ilang pari noong panahon ng kolonyalismo.
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- PADRE FLORENTINO -->   
+<div class="page page-florentino">
+    <video class="page-bg-video" autoplay muted loop>
+        <source src="videos/florentino.mp4" type="video/mp4">
+    </video>
+    <audio class="page-audio" loop preload="auto">
+    <source src="audio/florentino.mp3" type="audio/mp3">
+</audio>
+<audio class="page-audio" loop preload="auto">
+    <source src="audio/camorra-murmur.mp3" type="audio/mp3">
+</audio>
+    <div class="page-bg-overlay"></div>
+    <div class="page-container">
+        <div class="content-box">
+            <h2>Padre Florentino</h2>
+            <div class="img-wrapper">
+                <img src="Images/padre_florentino.jpg" alt="Padre Florentino" class="char-img">
+            </div>
+            <p>Matandang pari na may malalim na karunungan at pagmamahal sa bayan. Gabay ni Simoun sa huling sandali.
+                Siya ang kumakatawan sa moral na boses na nagtataguyod ng tunay na pagbabago sa lipunan.
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- PADRE FERNANDEZ -->
+<div class="page page-fernandez">
+    <video class="page-bg-video" autoplay muted loop>
+        <source src="videos/fernandez.mp4" type="video/mp4">
+    </video>
+    <audio class="page-audio" loop preload="auto">
+        <source src="audio/fernandez-choir.mp3" type="audio/mp3">
+    </audio>
+    <audio class="page-audio" loop preload="auto">
+        <source src="audio/fernandez-conversation.mp3" type="audio/mp3">
+    </audio>
+    <div class="page-bg-overlay"></div>
+    <div class="page-container">
+        <div class="content-box">
+            <h2>Padre Fernandez</h2>
+            <div class="img-wrapper">
+                <img src="Images/padre_fernandez.jpg" alt="Padre Fernandez" class="char-img">
+            </div>
+            <p>Prayle na may prinsipyo sa tamang paggawa ng batas at hustisya, aktibo sa simbahan at pamahalaan.
+                Siya ang kumakatawan sa moral na boses na nagtataguyod ng tunay na pagbabago sa lipunan.
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- PADRE IRENE -->
+<div class="page page-irene">
+    <video class="page-bg-video" autoplay muted loop>
+        <source src="videos/irene.mp4" type="video/mp4">
+    </video>
+    <audio class="page-audio" loop preload="auto">
+        <source src="audio/irene.mp3" type="audio/mp3">
+    </audio>
+    <audio class="page-audio" loop preload="auto">
+        <source src="audio/fernandez-conversation.mp3" type="audio/mp3">
+    </audio>
+    <div class="page-bg-overlay"></div>
+    <div class="page-container">
+        <div class="content-box">
+            <h2>Padre Irene</h2>
+            <div class="img-wrapper">
+                <img src="Images/padre_irene.jpg" alt="Padre Irene" class="char-img">
+            </div>
+            <p>Matandang prayle na may simpleng pamumuhay at paminsang kritikal sa mga maling gawain ng kanyang kapwa pari.
+                Madalas siyang nagiging tagapamagitan sa pagitan ng mga estudyante at ng mga prayle.
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- GINOONG PASTA -->
+<div class="page page-pasta">
+    <video class="page-bg-video" autoplay muted loop>
+        <source src="videos/pasta.mp4" type="video/mp4">
+    </video>
+    <audio class="page-audio" loop preload="auto">
+        <source src="audio/pasta.mp3" type="audio/mp3">
+    </audio>
+    <audio class="page-audio" loop preload="auto">
+        <source src="audio/pasta-pen-write70563.mp3" type="audio/mp3">
+    </audio>
+    <div class="page-bg-overlay"></div>
+    <div class="page-container">
+        <div class="content-box">
+            <h2>Ginoong Pasta</h2>
+            <div class="img-wrapper">
+                <img src="Images/ginoong_pasta.jpg" alt="Ginoong Pasta" class="char-img">
+            </div>
+            <p>Tagapayo ng mga estudyante at kilala sa kanyang pagiging propesyonal at abilidad sa legal na usapin.
+                Madalas siyang nagiging tagapamagitan sa pagitan ng mga estudyante at ng mga prayle.
+            </p>
+        </div>
+    </div>
+</div>
+
+    <!-- DON CUSTODIO -->
+<div class="page page-custodio">
+    <video class="page-bg-video" autoplay muted loop>
+        <source src="videos/custodio.mp4" type="video/mp4">
+    </video>
+    <audio class="page-audio" loop preload="auto">
+        <source src="audio/custodio.mp3" type="audio/mp3">
+    </audio>
+    <audio class="page-audio" loop preload="auto">
+        <source src="audio/custodio-gavel.mp3" type="audio/mp3">
+    </audio>
+    <div class="page-bg-overlay"></div>
+    <div class="page-container">
+        <div class="content-box">
+            <h2>Don Custodio</h2>
+            <div class="img-wrapper">
+                <img src="Images/don_custodio.jpg" alt="Don Custodio" class="char-img">
+            </div>
+            <p>Opisyal sa gobyerno, kilala sa pagiging mapagmataas at tagapagtanggol ng ideya na hindi niya naiintindihan.
+                Madalas siyang gumagawa ng desisyon na nakakaapekto sa marami kahit kulang siya sa tunay na kaalaman.
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- BEN ZAYB -->
+<div class="page page-benzayb">
+    <video class="page-bg-video" autoplay muted loop>
+        <source src="videos/zayb.mp4" type="video/mp4">
+    </video>
+    <audio class="page-audio" loop preload="auto">
+        <source src="audio/zayb.mp3" type="audio/mp3">
+    </audio>
+    <audio class="page-audio" loop preload="auto">
+        <source src="audio/zayb-typewriter-sound-effect-312919.mp3" type="audio/mp3">
+    </audio>
+    <div class="page-bg-overlay"></div>
+    <div class="page-container">
+        <div class="content-box">
+            <h2>Ben Zayb</h2>
+            <div class="img-wrapper">
+                <img src="Images/ben_zayb.jpg" alt="Ben Zayb" class="char-img">
+            </div>
+            <p>Manunulat at editor ng dyaryo na madalas naglalathala ng mga balitang nakakasama sa reputasyon ng iba.
+                Ipinapakita ng kanyang karakter kung paano maaaring manipulahin ng media ang pananaw ng publiko.
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- SANDOVAL -->
+<div class="page page-sandoval">
+    <video class="page-bg-video" autoplay muted loop>
+        <source src="videos/sandoval.mp4" type="video/mp4">
+    </video>
+    <audio class="page-audio" loop preload="auto">
+        <source src="audio/sandoval.mp3" type="audio/mp3">
+    </audio>
+    <audio class="page-audio" loop preload="auto">
+        <source src="audio/sandoval-conversation.mp3" type="audio/mp3">
+    </audio>
+    <div class="page-bg-overlay"></div>
+    <div class="page-container">
+        <div class="content-box">
+            <h2>Sandoval</h2>
+            <div class="img-wrapper">
+                <img src="Images/sandoval.jpg" alt="Sandoval" class="char-img">
+            </div>
+            <p>Banyagang estudyante na tumutulong sa mga kabataang Pilipino at interesado sa kalagayan ng bansa.
+                Madalas siyang nagpapakita ng simpatya sa pakikibaka ng mga Pilipino para sa pagbabago.
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- DONYA VICTORIAN -->
+<div class="page page-victorian">
+    <video class="page-bg-video" autoplay muted loop>
+        <source src="videos/victorina.mp4" type="video/mp4">
+    </video>
+    <audio class="page-audio" loop preload="auto">
+        <source src="audio/victorina.mp3" type="audio/mp3">
+    </audio>
+    <audio class="page-audio" loop preload="auto">
+        <source src="audio/gomez-chatter.mp3" type="audio/mp3">
+    </audio>
+    <div class="page-bg-overlay"></div>
+    <div class="page-container">
+        <div class="content-box">
+            <h2>Donya Victorina</h2>
+            <div class="img-wrapper">
+                <img src="Images/donya_victorina.jpg" alt="Donya Victorina" class="char-img">
+            </div>
+            <p>Isang babaeng Pilipina na labis na nahumaling sa kulturang Kastila at pilit ginagaya ang kanilang asal at pananamit.
+                Dahil sa kanyang labis na paghanga sa mga Kastila, madalas niyang minamaliit ang kapwa Pilipino upang magmukhang mas mataas ang kanyang katayuan sa lipunan.
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- QUIROGA -->
+<div class="page page-quiroga">
+    <video class="page-bg-video" autoplay muted loop>
+        <source src="videos/quiroga.mp4" type="video/mp4">
+    </video>
+    <audio class="page-audio" loop preload="auto">
+        <source src="audio/quiroga.mp3" type="audio/mp3">
+    </audio>
+    <audio class="page-audio" loop preload="auto">
+        <source src="audio/quiroga-walking.mp3" type="audio/mp3">
+    </audio>
+    <div class="page-bg-overlay"></div>
+    <div class="page-container">
+        <div class="content-box">
+            <h2>Quiroga</h2>
+            <div class="img-wrapper">
+                <img src="Images/quiroga.jpg" alt="Quiroga" class="char-img">
+            </div>
+            <p>Negosyante na kilala sa panlilinlang at paminsang abusado sa kanyang kapangyarihan at kayamanan.
+                Siya ay isang simbolo ng mga mapagsamantalang negosyante na nagtataguyod ng kanilang sariling interes sa kabila ng kapakanan ng iba.
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- HERMANA BALI -->
+<div class="page page-bali">
+    <video class="page-bg-video" autoplay muted loop>
+        <source src="videos/bali.mp4" type="video/mp4">
+    </video>
+    <audio class="page-audio" loop preload="auto">
+        <source src="audio/bali.mp3" type="audio/mp3">
+    </audio>
+    <audio class="page-audio" loop preload="auto">
+        <source src="audio/basiliofire-sounds-356121.mp3" type="audio/mp3">
+    </audio>
+    <div class="page-bg-overlay"></div>
+    <div class="page-container">
+        <div class="content-box">
+            <h2>Hermana Bali</h2>
+            <div class="img-wrapper">
+                <img src="Images/hermana_bali.jpg" alt="Hermana Bali" class="char-img">
+            </div>
+            <p>Guro na disiplinado sa estudyante ngunit minsang mahigpit sa di-kailangang paraan.
+                Ipinapakita ng kanyang karakter ang konserbatibong pananaw ng ilang tao noong panahong iyon.
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- HERMANA PENCHANG -->
+<div class="page page-penchang">
+    <video class="page-bg-video" autoplay muted loop>
+        <source src="videos/penchang.mp4" type="video/mp4">
+    </video>
+    <audio class="page-audio" loop preload="auto">
+        <source src="audio/penchang.mp3" type="audio/mp3">
+    </audio>
+    <audio class="page-audio" loop preload="auto">
+        <source src="audio/penchang-bell.mp3" type="audio/mp3">
+    </audio>
+    <div class="page-bg-overlay"></div>
+    <div class="page-container">
+        <div class="content-box">
+            <h2>Hermana Penchang</h2>
+            <div class="img-wrapper">
+                <img src="Images/hermana_penchang.jpg" alt="Hermana Penchang" class="char-img">
+            </div>
+            <p>Guro sa paaralan, kilala sa pagiging matulungin sa mga estudyante ngunit mahigpit sa tuntunin ng paaralan.
+                Naniniwala siya na ang disiplina at relihiyon ang susi sa tamang pagpapalaki ng kabataan.
+            </p>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
